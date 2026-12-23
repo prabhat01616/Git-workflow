@@ -12,10 +12,6 @@ This repository contains my hands-on practice with Git and GitHub, focusing on v
 - Working with the main branch
 
 ## Technologies
-- Git
-- GitHub
-- HTML
-- VS Code
-
+- Git , - GitHub , - HTML , - VS Code
 ## Learning Goal
 To strengthen my version control skills as part of my journey towards becoming a DevOps Engineer.
